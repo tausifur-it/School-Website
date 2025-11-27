@@ -1,0 +1,82 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background: #004aad;
+    color: white;
+    padding: 15px 40px;
+}
+
+.nav-links { display: flex; gap: 20px; }
+.nav-links a { color: white; text-decoration: none; }
+.nav-links a:hover { text-decoration: underline; }
+
+/* HERO SECTION */
+.hero {
+    height: 80vh;
+    background: url('assets/images/school-bg.jpg') center/cover;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-text { width: 100%; }
+.btn {
+    background: #004aad;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+    background: white;
+}
+
+.feature {
+    width: 30%;
+    background: #e8f0ff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* FORMS */
+.form-box {
+    width: 50%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-box input, .form-box button {
+    padding: 12px;
+    font-size: 16px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+footer {
+    background: #004aad;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: 50px;
+}
